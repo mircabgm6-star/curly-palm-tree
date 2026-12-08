@@ -1,47 +1,254 @@
-
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>404 - Page Not Found</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body{
-      margin:0;
-      height:100vh;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      background:#0f172a;
-      color:#fff;
-      font-family: Arial, sans-serif;
-      text-align:center;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#202124">
+<title>404 Not Found</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background: #202124;
+    color: #9aa0a6;
+    font-family: Roboto, Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+}
+
+.error-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 14.3vh 6.65% 120px;
+    padding-top: 14.3dvh;
+}
+
+/* Chrome Broken File Icon */
+.file-icon {
+    display: block;
+    width: 40px;
+    height: 49px;
+    margin: 0 0 55px;
+    flex-shrink: 0;
+}
+
+.file-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Main Heading */
+.heading {
+    margin: 0 0 16px;
+    padding: 0;
+
+    color: #9aa0a6;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.42;
+    letter-spacing: 0;
+
+    overflow-wrap: anywhere;
+}
+
+/* Description */
+.description {
+    margin: 0 0 5px;
+    padding: 0;
+
+    color: #9aa0a6;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* Requested URL */
+.request-url {
+    margin: 0 0 20px;
+    padding: 0;
+
+    color: #bdc1c6;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+/* HTTP Error */
+.error-code {
+    margin: 0;
+    padding: 0;
+
+    color: #9aa0a6;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* Reload Button */
+.reload-button {
+    position: fixed;
+    left: 6.65%;
+    bottom: 4.75%;
+
+    width: 86.7%;
+    height: 56px;
+
+    border: none;
+    outline: none;
+    border-radius: 50px;
+
+    background: #8ab4f8;
+    color: #202124;
+
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reload-button:active {
+    background: #aecbfa;
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+    .heading {
+        font-size: 21px;
     }
-    h1{font-size:80px;margin:0;color:#f97316;}
-    p{opacity:.8}
-    a{
-      display:inline-block;
-      margin-top:15px;
-      padding:10px 18px;
-      background:#f97316;
-      color:#000;
-      text-decoration:none;
-      border-radius:6px;
-      font-weight:bold;
+
+    .description,
+    .request-url {
+        font-size: 15px;
     }
-  </style>
+
+    .error-code {
+        font-size: 13px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 700px) {
+    .error-page {
+        max-width: 850px;
+        padding-left: 46px;
+        padding-right: 46px;
+    }
+
+    .file-icon {
+        width: 70px;
+        height: 85px;
+        margin-bottom: 95px;
+    }
+
+    .heading {
+        font-size: 38px;
+    }
+
+    .description,
+    .request-url {
+        font-size: 27px;
+    }
+
+    .error-code {
+        font-size: 23px;
+    }
+
+    .reload-button {
+        height: 98px;
+        font-size: 25px;
+    }
+}
+</style>
 </head>
+
 <body>
-  <div>
-    <h1>404</h1>
-    <p>Oops! This page does not exist.</p>
-    <a href="/">Go Home</a>
-  </div>
-  <script>
-    var q = "R29vZ2xl";
-    var decoded = atob(q);
-    location.href = "https://www.google.com/search?q=" + encodeURIComponent(decoded);
-  </script>
+
+<main class="error-page">
+
+    <!-- Broken Document Icon -->
+    <div class="file-icon">
+        <svg viewBox="0 0 72 90"
+             xmlns="http://www.w3.org/2000/svg"
+             fill="none">
+
+            <path d="M5 5H48L67 24V85H5V5Z"
+                  stroke="#9AA0A6"
+                  stroke-width="6"/>
+
+            <path d="M48 5V24H67"
+                  stroke="#9AA0A6"
+                  stroke-width="6"/>
+
+            <path d="M22 27V38"
+                  stroke="#9AA0A6"
+                  stroke-width="7"/>
+
+            <path d="M22 62H36L44 68H57"
+                  stroke="#9AA0A6"
+                  stroke-width="6"/>
+
+            <path d="M22 68H30"
+                  stroke="#9AA0A6"
+                  stroke-width="6"/>
+
+        </svg>
+    </div>
+
+    <!-- Error Heading -->
+    <h1 class="heading">
+        This <span id="domain"></span> page can't be found
+    </h1>
+
+    <!-- Description -->
+    <p class="description">
+        No webpage was found for the web address:
+    </p>
+
+    <!-- Current URL -->
+    <p class="request-url" id="current-url"></p>
+
+    <!-- Error Status -->
+    <p class="error-code">
+        HTTP ERROR 404
+    </p>
+
+</main>
+
+<!-- Reload -->
+<button class="reload-button" onclick="window.location.reload()">
+    Reload
+</button>
+
+<script>
+(function () {
+    const hostname = window.location.hostname;
+    const currentURL = window.location.href;
+
+    document.getElementById("domain").textContent = hostname;
+    document.getElementById("current-url").textContent = currentURL;
+})();
+</script>
+
 </body>
 </html>
